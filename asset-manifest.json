@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/pocket-diary/static/js/main.9bc749a7.js",
+    "index.html": "/pocket-diary/index.html",
+    "main.9bc749a7.js.map": "/pocket-diary/static/js/main.9bc749a7.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.9bc749a7.js"
+  ]
+}
